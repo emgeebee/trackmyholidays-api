@@ -24,6 +24,6 @@
     "serverless": "^3.40.0",
     "serverless-api-gateway-throttling": "^2.0.3",
     "serverless-dynamodb-local": "^0.2.40",
-    "serverless-offline": "^13.10.1"
+    "serverless-offline": "^14.8.5"
   }
 }
